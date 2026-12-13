@@ -1,0 +1,73 @@
+{
+  "seed": 42,
+  "inner_v1_oof": "v3_inner_v1_oof.csv",
+  "real_contrast_pool_id_sha256": "fb537a4e6cb89d07d7587f7db6fe9c0bc3f40e084cd30e13a3d1f48ea2b6c703",
+  "inner_v1_oof_fit_id_sha256": "643964fa89a3cf8e4c2fe6b61574bbc47d57ddca76bdb8d8dc0c50b7404eb1b7",
+  "real_contrast_candidates_by_vertical": {
+    "Services": 47,
+    "Realty": 87,
+    "Transport": 126,
+    "Goods": 92
+  },
+  "real_contrast_scaled_target_range": [
+    300,
+    400
+  ],
+  "real_contrast_minimum_enforced": true,
+  "real_contrast_pairs_used": 317,
+  "heldout_real_control_sources_excluded": 35,
+  "template_pairs_replaced": 317,
+  "template_examples_used": 958,
+  "real_counterfactual_examples_used": 317,
+  "vertical_pair_plan": {
+    "Services": 400,
+    "Realty": 160,
+    "Transport": 140,
+    "Goods": 100
+  },
+  "overlap_audits": {
+    "templates": {
+      "similarity_threshold": 0.94,
+      "compared_examples": 1600,
+      "exact_masked_overlap_examples_by_split": {},
+      "near_overlap_examples_by_split": {},
+      "max_similarity_to_real_dialogue": 0.0,
+      "max_word_shingle_jaccard_to_real_dialogue": 0.09090909090909091,
+      "internal_duplicate_pairs": 4,
+      "internal_conflict_pairs": 0,
+      "dropped_pairs": 4,
+      "kept_pairs": 796,
+      "kept_examples": 1592,
+      "split_labels_accessed": false
+    },
+    "controls": {
+      "similarity_threshold": 0.94,
+      "compared_examples": 140,
+      "exact_masked_overlap_examples_by_split": {},
+      "near_overlap_examples_by_split": {},
+      "max_similarity_to_real_dialogue": 0.0,
+      "max_word_shingle_jaccard_to_real_dialogue": 0.0,
+      "internal_duplicate_pairs": 0,
+      "internal_conflict_pairs": 0,
+      "dropped_pairs": 0,
+      "kept_pairs": 70,
+      "kept_examples": 140,
+      "split_labels_accessed": false
+    },
+    "real_counterfactuals": {
+      "similarity_threshold": 0.94,
+      "compared_examples": 317,
+      "exact_masked_overlap_examples_by_split": {},
+      "near_overlap_examples_by_split": {},
+      "max_similarity_to_real_dialogue": 0.0,
+      "max_word_shingle_jaccard_to_real_dialogue": 0.2549019607843137,
+      "internal_duplicate_pairs": 0,
+      "internal_conflict_pairs": 0,
+      "dropped_pairs": 0,
+      "kept_pairs": 317,
+      "kept_examples": 317,
+      "split_labels_accessed": false
+    }
+  },
+  "fit_ids_used_for_amount_pools": "3e8fee574f918e21c1fd4dfb635840afb69eb932f80bbdcb9790bca5d713009f"
+}

@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+runs/
+/data/
+*.pt
+/avito-model-weights.zip
+/answer.csv
+/reproduction/*.gz
+/reproduction/cv/
+/reproduction/cv_fold_assignments.csv
+/reproduction/oof_predictions.csv

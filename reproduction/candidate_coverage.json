@@ -1,0 +1,144 @@
+{
+  "clean_train": {
+    "Goods": {
+      "N": 4974,
+      "T": 1921,
+      "H": 1915,
+      "H_over_T": 0.9968766267568975,
+      "candidate_ceiling_F1": 0.9984358706986444,
+      "mean_candidates": 2.97848813831926,
+      "p95_candidates": 12.349999999999454,
+      "max_candidates": 90,
+      "target_not_in_buyer_messages": 6,
+      "target_found_only_in_seller_messages": 4,
+      "candidate_parser_misses": 0
+    },
+    "Transport": {
+      "N": 5985,
+      "T": 2956,
+      "H": 2949,
+      "H_over_T": 0.9976319350473613,
+      "candidate_ceiling_F1": 0.9988145639288738,
+      "mean_candidates": 3.764578111946533,
+      "p95_candidates": 15.0,
+      "max_candidates": 161,
+      "target_not_in_buyer_messages": 7,
+      "target_found_only_in_seller_messages": 5,
+      "candidate_parser_misses": 0
+    },
+    "Realty": {
+      "N": 4555,
+      "T": 1339,
+      "H": 1335,
+      "H_over_T": 0.9970126960418223,
+      "candidate_ceiling_F1": 0.9985041136873598,
+      "mean_candidates": 4.309330406147091,
+      "p95_candidates": 19.0,
+      "max_candidates": 170,
+      "target_not_in_buyer_messages": 4,
+      "target_found_only_in_seller_messages": 3,
+      "candidate_parser_misses": 0
+    },
+    "Services": {
+      "N": 4349,
+      "T": 559,
+      "H": 553,
+      "H_over_T": 0.9892665474060823,
+      "candidate_ceiling_F1": 0.9946043165467626,
+      "mean_candidates": 7.627730512761555,
+      "p95_candidates": 31.0,
+      "max_candidates": 321,
+      "target_not_in_buyer_messages": 6,
+      "target_found_only_in_seller_messages": 6,
+      "candidate_parser_misses": 0
+    },
+    "overall": {
+      "T": 6775,
+      "H": 6752,
+      "H_over_T": 0.9966051660516605,
+      "macro_candidate_ceiling_F1": 0.9975897162154101
+    }
+  },
+  "val": {
+    "Goods": {
+      "N": 908,
+      "T": 315,
+      "H": 314,
+      "H_over_T": 0.9968253968253968,
+      "candidate_ceiling_F1": 0.9984101748807631,
+      "mean_candidates": 2.9273127753303965,
+      "p95_candidates": 12.0,
+      "max_candidates": 72,
+      "target_not_in_buyer_messages": 1,
+      "target_found_only_in_seller_messages": 1,
+      "candidate_parser_misses": 0
+    },
+    "Transport": {
+      "N": 1433,
+      "T": 745,
+      "H": 743,
+      "H_over_T": 0.9973154362416108,
+      "candidate_ceiling_F1": 0.9986559139784946,
+      "mean_candidates": 3.4877878576413117,
+      "p95_candidates": 14.0,
+      "max_candidates": 67,
+      "target_not_in_buyer_messages": 2,
+      "target_found_only_in_seller_messages": 2,
+      "candidate_parser_misses": 0
+    },
+    "Realty": {
+      "N": 687,
+      "T": 157,
+      "H": 155,
+      "H_over_T": 0.9872611464968153,
+      "candidate_ceiling_F1": 0.9935897435897436,
+      "mean_candidates": 4.259097525473071,
+      "p95_candidates": 19.0,
+      "max_candidates": 163,
+      "target_not_in_buyer_messages": 2,
+      "target_found_only_in_seller_messages": 1,
+      "candidate_parser_misses": 0
+    },
+    "Services": {
+      "N": 593,
+      "T": 47,
+      "H": 45,
+      "H_over_T": 0.9574468085106383,
+      "candidate_ceiling_F1": 0.9782608695652174,
+      "mean_candidates": 5.947723440134907,
+      "p95_candidates": 28.0,
+      "max_candidates": 92,
+      "target_not_in_buyer_messages": 2,
+      "target_found_only_in_seller_messages": 2,
+      "candidate_parser_misses": 0
+    },
+    "overall": {
+      "T": 1264,
+      "H": 1257,
+      "H_over_T": 0.9944620253164557,
+      "macro_candidate_ceiling_F1": 0.9922291755035547
+    }
+  },
+  "test": {
+    "Goods": {
+      "rows": 911,
+      "mean_candidates": 2.7596048298572997,
+      "p95_candidates": 12.0
+    },
+    "Transport": {
+      "rows": 1298,
+      "mean_candidates": 3.788135593220339,
+      "p95_candidates": 15.0
+    },
+    "Realty": {
+      "rows": 580,
+      "mean_candidates": 4.120689655172414,
+      "p95_candidates": 19.0
+    },
+    "Services": {
+      "rows": 560,
+      "mean_candidates": 7.426785714285714,
+      "p95_candidates": 28.049999999999955
+    }
+  }
+}
